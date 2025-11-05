@@ -1,0 +1,3 @@
+WED:12:PL:Lab 
+WED:14:LA:Seminar 
+WED:19:OS:Lab
